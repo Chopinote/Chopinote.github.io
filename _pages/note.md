@@ -15,6 +15,6 @@ I participated in a reading group on causal inference, high-dimensional statisti
 
 ### Semiparametric Theory
 
-I am currently participating in a reading group on semiparametric theory, based on Tsiatis' [*Semiparametric Theory and Missing Data*](https://link.springer.com/book/10.1007/0-387-37345-4){:target="_blank"}.
+I participated in a reading group on semiparametric theory, based on Tsiatis' [*Semiparametric Theory and Missing Data*](https://link.springer.com/book/10.1007/0-387-37345-4){:target="_blank"}, organized by [Prof. Yuqian Zhang](https://yuqianruc.github.io) at the Institute of Statistics and Big Data, Renmin University of China, during Spring 2026.
 
 - Chapter 5 slides: [[PDF]](/assets/pdf/semiparametric_ppt3_chap5_1.pdf){:target="_blank"}
