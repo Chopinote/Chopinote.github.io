@@ -14,7 +14,7 @@ nav_order: 2
   <br> [[arXiv]](https://arxiv.org/abs/2603.21042){:target="_blank"}
 
 - **The Roles of Pre- and Post-Outcome Surrogates in Semi-Supervised Linear Regression**
-  <br> Kai Chen, **Zhanhao Yan**, and Yuqian Zhang.
+  <br> Kai Chen\#, **Zhanhao Yan**\#, and Yuqian Zhang\#. (\#alphabetical order)
   <br> [[arXiv]](https://arxiv.org/abs/2611.36317){:target="_blank"}
 
 - **Generative Modeling of Point Processes with Application to Brain Structural Connectivity Analysis**
