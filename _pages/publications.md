@@ -18,7 +18,7 @@ nav_order: 2
   <br> [[arXiv]](https://arxiv.org/abs/2611.36317){:target="_blank"}
 
 - **Generative Modeling of Point Processes with Application to Brain Structural Connectivity Analysis**
-  <br> **Zhanhao Yan**, Lexin Li, and Zhengwu Zhang.
+  <br> **Zhanhao Yan**, Zhengwu Zhang, and Lexin Li.
   <br> Submitted.
 
 ### Ongoing Research
