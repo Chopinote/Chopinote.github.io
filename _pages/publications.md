@@ -13,7 +13,7 @@ nav_order: 2
   <br> Shuoxun Xu\*, **Zhanhao Yan**\*, and Lexin Li. (\*equal contribution)
   <br> [[arXiv]](https://arxiv.org/abs/2603.21042){:target="_blank"}
 
-- **On the Role of Surrogates in Semi-Supervised Linear Regression**
+- **The Roles of Pre- and Post-Outcome Surrogates in Semi-Supervised Linear Regression**
   <br> Kai Chen, **Zhanhao Yan**, and Yuqian Zhang.
   <br> [[arXiv]](https://arxiv.org/abs/2611.36317){:target="_blank"}
 
