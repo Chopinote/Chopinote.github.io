@@ -15,11 +15,11 @@ nav_order: 2
 
 - **On the Role of Surrogates in Semi-Supervised Linear Regression**
   <br> Kai Chen, **Zhanhao Yan**, and Yuqian Zhang.
-  <br> Manuscript available upon request.
+  <br> [[arXiv]](https://arxiv.org/abs/2611.36317){:target="_blank"}
 
-- **Generative Modeling of Point Process with Application to Brain Structural Connectivity Analysis**
+- **Generative Modeling of Point Processes with Application to Brain Structural Connectivity Analysis**
   <br> **Zhanhao Yan**, Lexin Li, and Zhengwu Zhang.
-  <br> Manuscript available upon request.
+  <br> Submitted.
 
 ### Ongoing Research
 
